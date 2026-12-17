@@ -1,0 +1,1193 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FLYFOUDA للسياحة والسفر - رحلات طيران وفنادق وتأشيرات وبرامج سياحية حول العالم.">
+<meta name="theme-color" content="#07182d">
+<title>FLYFOUDA | Travel & Tourism</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --navy: #07182d;
+  --navy2: #102a46;
+  --gold: #d3b16c;
+  --gold2: #f1d99d;
+  --white: #fff;
+  --light: #f5f6f8;
+  --text: #243247;
+  --muted: #778397;
+  --radius: 18px;
+  --shadow: 0 12px 35px rgba(7,24,45,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.container {
+  width: min(1160px, 91%);
+  margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+  background: rgba(7,24,45,.97);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(211,177,108,.2);
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold);
+}
+
+.logo-icon {
+  font-size: 31px;
+}
+
+.logo h2 {
+  font-size: 24px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  color: white;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 7px 12px;
+  border-radius: 8px;
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  color: white;
+  font-size: 24px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+    linear-gradient(90deg, rgba(7,24,45,.35), rgba(7,24,45,.93)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85") center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 720px;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  color: var(--gold2);
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.4;
+  font-weight: 900;
+}
+
+.hero h1 span { color: var(--gold); }
+
+.hero p {
+  font-size: 16px;
+  color: #e1e7ef;
+  margin: 17px 0 30px;
+  line-height: 2;
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 25px;
+  border-radius: 9px;
+  font-weight: 800;
+  border: 1px solid transparent;
+  transition: .3s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: var(--gold2);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border-color: white;
+  color: white;
+  background: transparent;
+  margin-right: 10px;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+/* BOOKING */
+
+.booking-wrap {
+  position: relative;
+  margin-top: -65px;
+  z-index: 5;
+}
+
+.booking {
+  background: white;
+  padding: 27px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.booking h3 {
+  color: var(--navy);
+  margin-bottom: 18px;
+  font-size: 19px;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.field input, .field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e5eb;
+  border-radius: 8px;
+  background: #fafbfc;
+  outline: none;
+  color: var(--text);
+  min-width: 0;
+}
+
+.field input:focus, .field select:focus {
+  border-color: var(--gold);
+}
+
+.booking-submit {
+  width: 100%;
+  margin-top: 18px;
+  border: none;
+}
+
+/* GENERAL */
+
+section { padding: 85px 0; }
+
+.section-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-head .eyebrow {
+  color: #a88846;
+  margin-bottom: 5px;
+}
+
+.section-head h2 {
+  color: var(--navy);
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 900;
+}
+
+.section-head p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 9px;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: .3s;
+  border-bottom: 3px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+}
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  margin: auto auto 17px;
+  background: #f5efdf;
+  color: #a98743;
+  font-size: 25px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* DESTINATIONS */
+
+.destinations {
+  background: #fff;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.dest-card {
+  position: relative;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+  background: var(--navy);
+}
+
+.dest-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.dest-card:hover img { transform: scale(1.1); }
+
+.dest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 30%, rgba(4,17,32,.95));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  color: white;
+}
+
+.dest-overlay h3 { font-size: 25px; }
+.dest-overlay p { color: #e1e1e1; font-size: 13px; }
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-img {
+  height: 430px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-content h2 {
+  color: var(--navy);
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 17px;
+}
+
+.about-content p {
+  color: var(--muted);
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.feature i { color: #b18b47; }
+
+/* CTA */
+
+.cta {
+  background: linear-gradient(120deg, #07182d, #173a5d);
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta h2 {
+  font-size: 34px;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.cta p {
+  color: #d6dce5;
+  margin-bottom: 25px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 35px;
+}
+
+.contact-info {
+  background: var(--navy);
+  color: white;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.contact-info h3 {
+  color: var(--gold);
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 15px;
+  margin: 24px 0;
+  font-size: 13px;
+}
+
+.contact-item i {
+  color: var(--gold);
+  font-size: 19px;
+}
+
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.contact-form .field { margin-bottom: 15px; }
+
+.contact-form textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 12px;
+  border: 1px solid #e0e5eb;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.contact-form button { width: 100%; }
+
+/* FOOTER */
+
+footer {
+  background: #04101f;
+  color: white;
+  padding: 45px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 30px;
+}
+
+footer h3 { color: var(--gold); margin-bottom: 17px; }
+footer p, footer a { color: #aab6c4; font-size: 13px; line-height: 2.2; }
+footer a:hover { color: var(--gold); }
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.socials a {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #526071;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #29394a;
+  padding-top: 20px;
+  font-size: 11px;
+  color: #8391a2;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  left: 22px;
+  width: 55px;
+  height: 55px;
+  background: #20c66b;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 29px;
+  box-shadow: 0 5px 20px #0003;
+  z-index: 999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .nav-links {
+    position: absolute;
+    top: 78px;
+    right: 0;
+    width: 100%;
+    background: var(--navy);
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 6%;
+    gap: 15px;
+  }
+
+  .nav-links.active { display: flex; }
+  .menu-btn { display: block; }
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .booking-grid { grid-template-columns: repeat(2,1fr); }
+  .about-grid { gap: 25px; }
+}
+
+@media(max-width: 600px) {
+  .hero { min-height: 550px; }
+  .hero-content { padding: 65px 0 90px; }
+  .hero p { font-size: 14px; }
+  .btn { padding: 11px 15px; font-size: 12px; }
+  .booking-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .service-card { padding: 22px 10px; }
+  .dest-grid { grid-template-columns: 1fr; }
+  .dest-card { height: 300px; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .about-img { height: 290px; }
+  .about-content h2 { font-size: 27px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  section { padding: 60px 0; }
+  .logo h2 { font-size: 20px; }
+  .cta h2 { font-size: 26px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      <i class="fa-solid fa-plane-departure logo-icon"></i>
+      <div>
+        <h2>FLYFOUDA</h2>
+        <small>TRAVEL & TOURISM</small>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+      <a href="#destinations" data-ar="الوجهات" data-en="Destinations">الوجهات</a>
+      <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+      <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn">EN</button>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">YOUR JOURNEY STARTS HERE</div>
+
+      <h1>
+        اكتشف العالم<br>
+        مع <span>FLYFOUDA</span>
+      </h1>
+
+      <p>
+        رحلتك القادمة تبدأ من هنا.
+        اكتشف أجمل الوجهات السياحية واستمتع
+        بخدمات السفر والطيران والفنادق
+        مع تجربة حجز مميزة.
+      </p>
+
+      <a href="#booking" class="btn btn-gold">
+        <i class="fa-solid fa-plane"></i>
+        احجز رحلتك الآن
+      </a>
+
+      <a href="#destinations" class="btn btn-outline">
+        اكتشف الوجهات
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+
+<div class="container booking-wrap" id="booking">
+  <div class="booking">
+
+    <h3><i class="fa-solid fa-earth-americas"></i> خطط لرحلتك القادمة</h3>
+
+    <form id="bookingForm">
+
+      <div class="booking-grid">
+
+        <div class="field">
+          <label>نوع الخدمة</label>
+          <select id="service" required>
+            <option value="حجز طيران">حجز طيران</option>
+            <option value="حجز فندق">حجز فندق</option>
+            <option value="رحلة سياحية">رحلة سياحية</option>
+            <option value="تأشيرة">تأشيرة</option>
+            <option value="عمرة">عمرة</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>من</label>
+          <input id="from" type="text" placeholder="مدينة المغادرة">
+        </div>
+
+        <div class="field">
+          <label>إلى</label>
+          <input id="to" type="text" placeholder="الوجهة المطلوبة">
+        </div>
+
+        <div class="field">
+          <label>تاريخ السفر</label>
+          <input id="travelDate" type="date">
+        </div>
+
+      </div>
+
+      <button class="btn btn-gold booking-submit" type="submit">
+        <i class="fa-brands fa-whatsapp"></i>
+        إرسال طلب الحجز
+      </button>
+
+    </form>
+  </div>
+</div>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">OUR SERVICES</div>
+      <h2>خدماتنا السياحية</h2>
+      <p>كل ما تحتاجه لرحلة متكاملة في مكان واحد</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+        <h3>حجز الطيران</h3>
+        <p>حجوزات الطيران المحلية والدولية ومساعدتك في اختيار رحلتك.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+        <h3>الفنادق والإقامة</h3>
+        <p>اختيارات متنوعة للفنادق والإقامة تناسب احتياجاتك.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-passport"></i></div>
+        <h3>التأشيرات</h3>
+        <p>خدمات ومساعدة في إجراءات التأشيرات وتجهيز المستندات.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-kaaba"></i></div>
+        <h3>الحج والعمرة</h3>
+        <p>برامج العمرة والرحلات الدينية وتنظيم تفاصيل السفر.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+        <h3>السياحة الخارجية</h3>
+        <p>اكتشف أشهر الوجهات العالمية واستمتع بتجارب جديدة.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+        <h3>السياحة الداخلية</h3>
+        <p>رحلات مميزة إلى أجمل المناطق السياحية داخل مصر.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-car"></i></div>
+        <h3>الانتقالات</h3>
+        <p>تنظيم انتقالاتك لتستمتع برحلة أكثر راحة.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>خدمة العملاء</h3>
+        <p>مساعدتك والإجابة عن استفساراتك قبل وأثناء رحلتك.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+
+<section class="destinations" id="destinations">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">EXPLORE THE WORLD</div>
+      <h2>وجهات تستحق الاكتشاف</h2>
+      <p>اختر وجهتك القادمة ودعنا نساعدك في التخطيط</p>
+    </div>
+
+    <div class="dest-grid">
+
+      <div class="dest-card" data-destination="تركيا">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80" alt="تركيا" loading="lazy">
+        <div class="dest-overlay">
+          <h3>تركيا</h3>
+          <p>تاريخ وطبيعة وتجارب لا تُنسى</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-destination="دبي">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="دبي" loading="lazy">
+        <div class="dest-overlay">
+          <h3>دبي</h3>
+          <p>الفخامة والتسوق والترفيه</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-destination="المالديف">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80" alt="المالديف" loading="lazy">
+        <div class="dest-overlay">
+          <h3>المالديف</h3>
+          <p>الاسترخاء وسط الطبيعة الساحرة</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-destination="سويسرا">
+        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=80" alt="سويسرا" loading="lazy">
+        <div class="dest-overlay">
+          <h3>سويسرا</h3>
+          <p>الجبال والبحيرات والمناظر الخلابة</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-destination="السعودية">
+        <img src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=900&q=80" alt="السعودية" loading="lazy">
+        <div class="dest-overlay">
+          <h3>السعودية</h3>
+          <p>رحلات روحانية وسياحية مميزة</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-destination="مصر">
+        <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=900&q=80" alt="مصر" loading="lazy">
+        <div class="dest-overlay">
+          <h3>مصر</h3>
+          <p>اكتشف جمال بلدك وتاريخها</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=85" alt="FLYFOUDA Travel" loading="lazy">
+    </div>
+
+    <div class="about-content">
+      <div class="eyebrow">ABOUT FLYFOUDA</div>
+
+      <h2>رحلتك تبدأ بثقة</h2>
+
+      <p>
+        FLYFOUDA هي وجهتك لخدمات السفر والسياحة.
+        نهدف إلى تقديم تجربة سفر منظمة ومريحة
+        من خلال مجموعة متنوعة من خدمات الطيران
+        والفنادق والبرامج السياحية والتأشيرات.
+      </p>
+
+      <div class="features">
+        <div class="feature"><i class="fa-solid fa-circle-check"></i> تنوع الخدمات</div>
+        <div class="feature"><i class="fa-solid fa-circle-check"></i> سهولة التواصل</div>
+        <div class="feature"><i class="fa-solid fa-circle-check"></i> اهتمام بالتفاصيل</div>
+        <div class="feature"><i class="fa-solid fa-circle-check"></i> حلول سفر متنوعة</div>
+      </div>
+
+      <br>
+
+      <a href="#contact" class="btn btn-gold">تواصل معنا</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+  <div class="container">
+    <div class="eyebrow">READY TO EXPLORE?</div>
+    <h2>العالم ينتظرك!</h2>
+    <p>أخبرنا بوجهتك وسنساعدك في التخطيط لرحلتك القادمة.</p>
+    <a href="#booking" class="btn btn-gold">
+      ابدأ رحلتك الآن <i class="fa-solid fa-arrow-left"></i>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>تواصل معنا</h2>
+      <p>يسعدنا استقبال استفساراتك وطلبات الحجز</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h3>FLYFOUDA</h3>
+        <p>نحن هنا لمساعدتك في اختيار رحلتك القادمة.</p>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>الهاتف<br>أضف رقم الشركة هنا</div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>WhatsApp<br>تواصل معنا مباشرة</div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>العنوان<br>أضف عنوان الشركة هنا</div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>البريد الإلكتروني<br>أضف بريد الشركة هنا</div>
+        </div>
+
+      </div>
+
+      <form class="contact-form" id="contactForm">
+
+        <h3>أرسل استفسارك</h3>
+
+        <div class="field">
+          <label>الاسم بالكامل</label>
+          <input type="text" id="customerName" placeholder="اكتب اسمك" required>
+        </div>
+
+        <div class="field">
+          <label>رقم الهاتف</label>
+          <input type="tel" id="customerPhone" placeholder="رقم التواصل" required>
+        </div>
+
+        <div class="field">
+          <label>نوع الاستفسار</label>
+          <select id="customerService">
+            <option>حجز طيران</option>
+            <option>فنادق</option>
+            <option>تأشيرات</option>
+            <option>عمرة</option>
+            <option>رحلات سياحية</option>
+            <option>استفسار آخر</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>رسالتك</label>
+          <textarea id="customerMessage" placeholder="اكتب تفاصيل طلبك..."></textarea>
+        </div>
+
+        <button class="btn btn-gold" type="submit">
+          <i class="fa-brands fa-whatsapp"></i>
+          إرسال الاستفسار
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>FLYFOUDA</h3>
+        <p>
+          بوابتك لاكتشاف العالم.
+          خدمات السفر والطيران والفنادق
+          والرحلات السياحية في مكان واحد.
+        </p>
+
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>روابط سريعة</h3>
+        <div class="footer-links">
+          <a href="#home">الرئيسية</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#destinations">الوجهات السياحية</a>
+          <a href="#about">من نحن</a>
+          <a href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>خدماتنا</h3>
+        <div class="footer-links">
+          <a href="#services">حجز الطيران</a>
+          <a href="#services">الفنادق</a>
+          <a href="#services">التأشيرات</a>
+          <a href="#services">الحج والعمرة</a>
+          <a href="#services">الرحلات السياحية</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> FLYFOUDA. All Rights Reserved.
+      <br>
+      Designed with <i class="fa-solid fa-heart" style="color:#d3b16c"></i>
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp" id="whatsappBtn" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+
+/* CONFIGURATION */
+
+// استبدل الرقم برقم واتساب الشركة مع كود الدولة
+// مثال مصر: 201xxxxxxxxx
+const WHATSAPP_NUMBER = "YOUR_WHATSAPP_NUMBER";
+
+/* WHATSAPP */
+
+function sendWhatsApp(message) {
+
+  if (WHATSAPP_NUMBER === "YOUR_WHATSAPP_NUMBER") {
+    alert("يرجى إضافة رقم واتساب الشركة داخل كود الموقع أولاً.");
+    return;
+  }
+
+  const url =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+
+document.getElementById("whatsappBtn").addEventListener("click", function(e) {
+  e.preventDefault();
+  sendWhatsApp("مرحباً FLYFOUDA، أريد الاستفسار عن خدمات السفر والسياحة.");
+});
+
+/* BOOKING FORM */
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const service = document.getElementById("service").value;
+  const from = document.getElementById("from").value || "غير محدد";
+  const to = document.getElementById("to").value || "غير محدد";
+  const date = document.getElementById("travelDate").value || "غير محدد";
+
+  const message =
+    "طلب حجز جديد - FLYFOUDA\n\n" +
+    "نوع الخدمة: " + service + "\n" +
+    "من: " + from + "\n" +
+    "إلى: " + to + "\n" +
+    "تاريخ السفر: " + date;
+
+  sendWhatsApp(message);
+});
+
+/* CONTACT FORM */
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const service = document.getElementById("customerService").value;
+  const message = document.getElementById("customerMessage").value.trim();
+
+  if (!name || !phone) {
+    alert("يرجى إدخال الاسم ورقم الهاتف.");
+    return;
+  }
+
+  const text =
+    "استفسار جديد - FLYFOUDA\n\n" +
+    "الاسم: " + name + "\n" +
+    "الهاتف: " + phone + "\n" +
+    "الخدمة: " + service + "\n" +
+    "الرسالة: " + (message || "لا توجد رسالة إضافية");
+
+  sendWhatsApp(text);
+});
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+
+  const icon = menuBtn.querySelector("i");
+  icon.classList.toggle("fa-bars");
+  icon.classList.toggle("fa-xmark");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuBtn.querySelector("i").classList.add("fa-bars");
+    menuBtn.querySelector("i").classList.remove("fa-xmark");
+  });
+});
+
+/* DESTINATION SELECTION */
+
+document.querySelectorAll(".dest-card").forEach(card => {
+  card.addEventListener("click", function() {
+    const destination = this.dataset.destination;
+
+    document.getElementById("to").value = destination;
+
+    document.getElementById("booking").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+
+/* LANGUAGE SWITCH */
+
+let currentLang = "ar";
+
+document.getElementById("langBtn").addEventListener("click", function() {
+
+  currentLang = currentLang === "ar" ? "en" : "ar";
+
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-ar]").forEach(element => {
+    element.textContent = element.dataset[currentLang];
+  });
+
+  this.textContent = currentLang === "ar" ? "EN" : "AR";
+});
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
